@@ -1,0 +1,1 @@
+This is the wiki for the Paper Game Economics Simulator. It describes the various classes and functions used to define player behaviour.
